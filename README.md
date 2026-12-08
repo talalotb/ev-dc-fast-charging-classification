@@ -68,33 +68,6 @@ Random Forest had the highest overall accuracy, but Decision Tree was selected f
 
 The model correctly classified 735 positive and 6,158 negative observations; it produced 101 false negatives and 44 false positives. Balanced accuracy decreased from 95.87% on training to 93.60% on testing.
 
-## Reproduce the analysis
-
-Python 3 and Jupyter are required. Download or clone this repository, then open a terminal in its root folder:
-
-```bash
-python -m pip install -r requirements.txt
-python -m jupyter notebook EV_Charging_Classification.ipynb
-```
-
-Select a Python kernel and run all cells from the beginning. Keep the `Data` folder and CSV filename unchanged. The notebook includes saved outputs from the original project; package versions may affect reproduced scores slightly. The original project used Python 3.13.9; the exact original library versions were not recorded.
-
-```text
-ev-dc-fast-charging-classification/
-├── README.md
-├── EV_Charging_Classification.ipynb
-├── requirements.txt
-├── .gitignore
-├── Data/
-│   ├── README.md
-│   └── alt_fuel_stations (Jul 29 2021).csv
-└── figures/
-    ├── target-distribution.png
-    ├── charging-network.png
-    ├── geographical-distribution.png
-    ├── validation-comparison.png
-    └── test-confusion-matrix.png
-```
 
 ## Limitations and next steps
 
@@ -108,10 +81,9 @@ Python · pandas · NumPy · Matplotlib · Seaborn · scikit-learn · Jupyter No
 
 Data cleaning, exploratory data analysis, categorical encoding, supervised classification, model selection, confusion matrices and technical reporting.
 
-## Acknowledgments and data license
+## Acknowledgments
 
 - Dataset: Muerdter, N. (2021). *Alternative Fueling Station Locations* [Data set]. National Renewable Energy Laboratory. https://doi.org/10.25984/1810832. The included original CSV is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [dataset attribution](Data/README.md).
-- Course methods: ISE-291, Topics 2–9, KFUPM (2026). The notebook contains additional references.
-- AI assistance: ChatGPT was used to assist with analysis development, explanations and portfolio preparation. The project is based on the course methods and the author's notebook results.
 
-No separate software license has been selected for the project code. The dataset's license applies to the dataset, not automatically to the project code.
+
+
